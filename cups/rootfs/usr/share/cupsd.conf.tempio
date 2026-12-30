@@ -36,7 +36,7 @@ WebInterface Yes
 # Restrict access to the server...
 <Location />
   Order allow,deny
-  Allow 172.0.0.1
+  Allow all
   Encryption {{if .require_ssl}}Required{{else}}IfRequested{{end}}
 </Location>
 
