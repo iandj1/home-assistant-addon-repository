@@ -36,14 +36,14 @@ WebInterface Yes
 # Restrict access to the server...
 <Location />
   Order allow,deny
-  Allow all
+  Allow 172.0.0.1
   Encryption {{if .require_ssl}}Required{{else}}IfRequested{{end}}
 </Location>
 
 # Restrict access to the admin pages...
 <Location /admin>
   Order allow,deny
-  Allow all
+  Allow 172.0.0.1
 </Location>
 
 # Restrict access to configuration files...
